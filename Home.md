@@ -1,0 +1,1 @@
+https://www.adobe.com/br/creativecloud/business/enterprise/xd.html
